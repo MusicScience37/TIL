@@ -45,16 +45,16 @@ Sphinx とその拡張機能を利用してソースコードや図、数式、�
         ci --> pages : 出力
     }
 
-    note right of pages : https://musicscience37.gitlab.io/til/\nでアクセス
+    note right of pages : https://musicscience37projects.gitlab.io/documents/til\nでアクセス
 
     node "DNS\nmusicscience37.com" as dns
-    dns -up-> pages : til.musicscience37.com CNAME MusicScience37.gitlab.io.
+    dns -up-> pages : til.musicscience37.com CNAME musicscience37projects.gitlab.io.
     note right of dns : https://til.musicscience37.com/\nで TIL へアクセスできるように設定
 
 リポジトリ
 ----------------
 
-- `GitLab の TIL リポジトリ <https://gitlab.com/MusicScience37/til>`_
+- `GitLab の TIL リポジトリ <https://gitlab.com/MusicScience37Projects/documents/til>`_
   （作業用）
 - `GitHub の TIL リポジトリ <https://github.com/MusicScience37/TIL>`_
   （ミラー）
