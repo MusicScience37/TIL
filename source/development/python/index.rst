@@ -14,3 +14,4 @@ Python
     plotly
     aiohttp
     cython
+    poetry_to_uv
