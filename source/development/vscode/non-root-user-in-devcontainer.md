@@ -60,7 +60,7 @@ root でないユーザでは使用できないことがあるため、
 
 ````{note}
 このサイトを作成しているリポジトリでは、
-Python の環境を管理する pyenv と poetry を作業用のユーザでも使えるように
+Python の環境を管理する pyenv と uv を作業用のユーザでも使えるように
 Dockerfile を調整する必要があった。
 
 ```Dockerfile
@@ -68,11 +68,11 @@ Dockerfile を調整する必要があった。
 RUN chmod 0777 /root && \
     chmod -R 0777 /root/.pyenv
 
-# poetry を作業用のユーザにもインストールしておく。
+# uv を作業用のユーザにもインストールしておく。
 USER $USERNAME
 WORKDIR /home/$USERNAME
 ENV PATH="/home/$USERNAME/.local/bin:$PATH"
-RUN pipx install poetry
+RUN pipx install uv
 
 ```
 ````

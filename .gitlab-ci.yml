@@ -16,19 +16,19 @@ pre-commit:
   needs: []
   image: ${SPHINX_IMAGE}
   variables:
-    POETRY_CACHE_DIR: ${CI_PROJECT_DIR}/.poetry-cache
+    UV_CACHE_DIR: ${CI_PROJECT_DIR}/.uv-cache
+    UV_LINK_MODE: copy
   script:
-    - poetry config virtualenvs.in-project true
-    - poetry env use 3.13
-    - poetry sync
-    - poetry run pre-commit run --all-files
+    - uv sync --locked --python 3.13
+    - uv run pre-commit run --all-files
+    - uv cache prune --ci
   cache:
     - key:
-        prefix: poetry
+        prefix: uv
         files:
-          - poetry.lock
+          - uv.lock
       paths:
-        - .poetry-cache
+        - .uv-cache
 
 spell check:
   stage: test
@@ -47,23 +47,23 @@ build:
   image: ${SPHINX_IMAGE}
   variables:
     PYDEVD_DISABLE_FILE_VALIDATION: 1
-    POETRY_CACHE_DIR: ${CI_PROJECT_DIR}/.poetry-cache
+    UV_CACHE_DIR: ${CI_PROJECT_DIR}/.uv-cache
+    UV_LINK_MODE: copy
   script:
-    - poetry config virtualenvs.in-project true
-    - poetry env use 3.13
-    - poetry sync
-    - poetry run ./build.sh
+    - uv sync --locked --python 3.13
+    - uv run ./build.sh
+    - uv cache prune --ci
   cache:
     - key:
-        prefix: poetry
+        prefix: uv
         files:
-          - poetry.lock
+          - uv.lock
       paths:
-        - .poetry-cache
+        - .uv-cache
     - key:
         prefix: jupyter
         files:
-          - poetry.lock
+          - uv.lock
       paths:
         - build/jupyter_cache
   artifacts:

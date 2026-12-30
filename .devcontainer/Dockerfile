@@ -26,8 +26,8 @@ RUN apt-get update && \
 # Install htmltest
 RUN curl https://htmltest.wjdp.uk | bash -s -- -b /usr/local/bin
 
-# Prepare poetry for $USERNAME user.
+# Prepare uv for $USERNAME user.
 USER $USERNAME
 WORKDIR /home/$USERNAME
 ENV PATH="/home/$USERNAME/.local/bin:$PATH"
-RUN pipx install poetry
+RUN pipx install uv

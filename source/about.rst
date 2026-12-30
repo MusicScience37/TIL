@@ -85,7 +85,7 @@ Sphinx とその拡張機能を利用してソースコードや図、数式、�
     `sphinx-book-theme <https://sphinx-book-theme.readthedocs.io/>`_
     をベースに配色と文字サイズを調整したものを使用している。
 
-- `Poetry <https://python-poetry.org/>`_
+- `uv <https://docs.astral.sh/uv/>`_
 
   - Python の仮想環境を管理するツール。
   - Python パッケージのバージョンを作業環境と CI 環境で揃えるために使用する。
