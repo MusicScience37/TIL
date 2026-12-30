@@ -6,11 +6,33 @@ Poetry から uv への移行についてまとめる。
 
 uv がインストールされていない環境の場合、以下のようにインストールする。
 
-```bash
-apt-get update
-apt-get install pipx
-pipx install uv
-```
+- Ubuntu の場合：
+
+  ```bash
+  apt-get update
+  apt-get install pipx
+  pipx install uv
+  ```
+
+- Windows の場合（通常の個人の開発環境へのインストール）：
+
+  PowerShell で以下を実行する。
+
+  ```powershell
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
+
+- Windows の CI 環境の場合：
+
+  PowerShell で以下を実行する。
+  （`UV_INSTALL_DIR` はインストール先ディレクトリのパス）
+
+  ```powershell
+  powershell -ExecutionPolicy ByPass -c {$env:UV_INSTALL_DIR = "C:\programs\uv";$env:UV_NO_MODIFY_PATH = "1";irm https://astral.sh/uv/install.ps1 | iex}
+  ```
+
+  その後、環境変数 `PATH` に `UV_INSTALL_DIR` と同じ値を追加する。
+  環境変数 `UV_PYTHON_INSTALL_DIR` を使用すると uv による Python のインストール先を指定できる。
 
 ## pyproject.toml の設定
 
