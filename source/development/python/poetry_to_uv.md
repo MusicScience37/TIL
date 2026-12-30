@@ -87,3 +87,10 @@ rm poetry.lock poetry.toml
 | `poetry env use 3.13` + `poetry sync` | `uv sync --python 3.13` |
 | `poetry build`                        | `uv build`              |
 | `poetry publish`                      | `uv publish`            |
+
+## その他
+
+- Python のバージョンは `UV_PYTHON` 環境変数で指定することが可能。
+- CI において Python パッケージのキャッシュを用意する場合は、 `uv cache prune --ci` というコマンドを実行してからキャッシュを作成すると良い
+  ([参考](https://docs.astral.sh/uv/concepts/cache/#caching-in-continuous-integration))。
+  キャッシュのディレクトリは `UV_CACHE_DIR` 環境変数で指定することが可能。
