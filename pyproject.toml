@@ -6,6 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Kenta Kabashima", email = "kenta_program37@hotmail.co.jp" },
 ]
+license-files = ["LICENSE.txt", "NOTICE.txt"]
 requires-python = ">=3.13,<3.15,!=3.14.1"
 
 dependencies = [
@@ -39,19 +40,37 @@ dependencies = [
     "setuptools (>=84.0.0,<85)",
 ]
 
-[tool.poetry.group.dev.dependencies]
-pre-commit = "^4.6.2"
-black = "^26.5.1"
-doc8 = "^2.0.0"
-sphinx-autobuild = "^2025.8.25"
-isort = "^9.0.2"
+[dependency-groups]
+dev = [
+    "pre-commit (>=4.6.2,<5)",
+    "black (>=26.5.1,<27)",
+    "doc8 (>=2.0.0,<3)",
+    "sphinx-autobuild (>=2025.8.25,<2026)",
+    "isort (>=9.0.2,<10)",
+]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"
 
 [tool.isort]
 profile = "black"
 
-[tool.poetry]
-packages = [{ include = "til_utils" }]
+[tool.uv]
+default-groups = "all"
+exclude-newer = "3 days"
+
+# sphinxcontrib-trimblank has an invalid requires-python (">=3.5.*"),
+# so uv can use it only with a direct URL and overridden metadata.
+[tool.uv.sources]
+sphinxcontrib-trimblank = { url = "https://files.pythonhosted.org/packages/da/7c/0d35bf80563b0c49a46703c726698b6bbcb8ef6ae8aa865083428e269cd7/sphinxcontrib_trimblank-1.0.3-py3-none-any.whl" }
+
+[[tool.uv.dependency-metadata]]
+name = "sphinxcontrib-trimblank"
+version = "1.0.3"
+requires-dist = ["sphinx"]
+requires-python = ">=3.5"
+
+[tool.uv.build-backend]
+module-name = "til_utils"
+module-root = ""

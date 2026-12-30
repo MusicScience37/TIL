@@ -7,7 +7,7 @@
     "**/*.pdf",
     "**/*.svg",
     "**/*.ipynb",
-    "poetry.lock"
+    "uv.lock"
   ],
   "dictionaryDefinitions": [],
   "dictionaries": [],

@@ -13,13 +13,13 @@ repos:
       - id: black
         name: black
         description: "Black: The uncompromising Python code formatter"
-        entry: poetry run black
+        entry: uv run black
         language: system
         require_serial: true
         types_or: [python, pyi]
       - id: isort
         name: isort
-        entry: poetry run isort
+        entry: uv run isort
         language: system
         require_serial: true
         types_or: [python, pyi]

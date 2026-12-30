@@ -29,11 +29,11 @@ default-groups = "all"
 ### ビルドバックエンド
 
 poetry ではビルドバックエンドとして `poetry-core` を使用していたが、uv 用のものに切り替えて以下のようにする。
-（バージョンは適宜見直す。）
+（バージョンは適宜見直す。上限を指定しないと `uv build` の実行時に警告が出る。）
 
 ```toml
 [build-system]
-requires = ["uv_build>=0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 ```
 
