@@ -2027,15 +2027,15 @@ wheels = [
 
 [[package]]
 name = "sphinx-orange-book-theme"
-version = "0.22.0"
+version = "0.23.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "sphinx" },
     { name = "sphinx-book-theme" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/ac/c26e0368c56938a0dfed29b358ff7db70994b83e0b1f3833b38b23c39838/sphinx_orange_book_theme-0.22.0.tar.gz", hash = "sha256:3fe3f4f1340bdb06f29638accbc4960e4f90f62061ecd01c3fa3b050c2a310a6", size = 4044, upload-time = "2026-11-23T14:25:40.734Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8e/1c/4284bc5bfc70eaee66ef79e33a9ba9a1c1a56e8258897f1cb0bde86d0012/sphinx_orange_book_theme-0.23.0.tar.gz", hash = "sha256:d1f8cb9223d146f4f2c7068ca8b70ea7027fb0e8ba6af65671ed9e6aec258226", size = 4551, upload-time = "2026-12-28T11:22:16.621Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9a/7b/6ca3900c393a4f8b0f7adf17873a1480acfe9689a816a2784eb0e44dbf82/sphinx_orange_book_theme-0.22.0-py3-none-any.whl", hash = "sha256:7791de830a63aa0537fea90ccb266516778ad2af5ecd2df8fabc0c863dbc3d69", size = 5553, upload-time = "2026-11-23T14:25:41.296Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/2c/2d9d8399367e3c4624dfbc6601bd2a45a9c23cf61ee71bd888e013293579/sphinx_orange_book_theme-0.23.0-py3-none-any.whl", hash = "sha256:a3cdd52e19bfd565bb63e0e7a27c6712d750c60144e52b6656032d7f2ddc2b93", size = 6294, upload-time = "2026-12-28T11:22:15.944Z" },
 ]
 
 [[package]]
@@ -2315,7 +2315,7 @@ requires-dist = [
     { name = "setuptools", specifier = ">=84.0.0,<85" },
     { name = "sphinx", specifier = ">=9.1.0,<10" },
     { name = "sphinx-copybutton", specifier = ">=0.5.2,<0.6.0" },
-    { name = "sphinx-orange-book-theme", specifier = ">=0.22.0,<0.23.0" },
+    { name = "sphinx-orange-book-theme", specifier = ">=0.23.0,<0.24.0" },
     { name = "sphinx-togglebutton", specifier = ">=0.4.5,<0.5.0" },
     { name = "sphinxcontrib-bibtex", specifier = ">=2.7.0,<3" },
     { name = "sphinxcontrib-plantuml", specifier = ">=0.31,<0.32" },
