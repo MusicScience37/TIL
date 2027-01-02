@@ -35,7 +35,7 @@ dependencies = [
     # Others
     "msgpack (>=1.2.3,<2)",
     "mpmath (>=1.4.1,<2)",
-    "ms37-designs @ git+https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git@v0.6.0",
+    "ms37-designs",
     # setuptools is required for sphinxcontrib-bibtex
     "setuptools (>=84.0.0,<85)",
 ]
@@ -64,6 +64,7 @@ exclude-newer = "3 days"
 # so uv can use it only with a direct URL and overridden metadata.
 [tool.uv.sources]
 sphinxcontrib-trimblank = { url = "https://files.pythonhosted.org/packages/da/7c/0d35bf80563b0c49a46703c726698b6bbcb8ef6ae8aa865083428e269cd7/sphinxcontrib_trimblank-1.0.3-py3-none-any.whl" }
+ms37-designs = { git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git", tag = "v0.6.1" }
 
 [[tool.uv.dependency-metadata]]
 name = "sphinxcontrib-trimblank"
