@@ -1134,8 +1134,8 @@ wheels = [
 
 [[package]]
 name = "ms37-designs"
-version = "0.5.0"
-source = { git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?rev=v0.6.0#549d3e6a95f289aac9061f44cfbdb977bc5de465" }
+version = "0.6.1"
+source = { git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?tag=v0.6.1#072e7ddc075aaeb38f8b5cc325996483138b001f" }
 dependencies = [
     { name = "ok-palette-lab" },
     { name = "plotly" },
@@ -2305,7 +2305,7 @@ requires-dist = [
     { name = "ipywidgets", specifier = ">=8.1.9,<9" },
     { name = "jupyterlab", specifier = ">=4.6.4,<5" },
     { name = "mpmath", specifier = ">=1.4.1,<2" },
-    { name = "ms37-designs", git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?rev=v0.6.0" },
+    { name = "ms37-designs", git = "https://gitlab.com/MusicScience37Projects/utility-libraries/ms37-designs.git?tag=v0.6.1" },
     { name = "msgpack", specifier = ">=1.2.3,<2" },
     { name = "myst-nb", specifier = ">=1.4.0,<2" },
     { name = "myst-parser", specifier = ">=5.1.0,<6" },
